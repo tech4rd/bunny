@@ -113,5 +113,7 @@ $ choosenim versions --installed
 $ choosenim stable
 $ choosenim 2.2.4
 $ choosenim 2.2.6
+$ choosenim show
+$ choosenim update stable
 ```
 
