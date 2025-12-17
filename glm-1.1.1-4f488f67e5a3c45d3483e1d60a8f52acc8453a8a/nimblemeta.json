@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "metaData": {
+    "url": "https://github.com/stavenko/nim-glm",
+    "downloadMethod": "git",
+    "vcsRevision": "c30414e241ad7fde9abc4f1dc7185268c4bbdbcd",
+    "files": [
+      "/glm/detail.nim",
+      "/glm.nim",
+      "/glm/mat.nim",
+      "/glm/.gitignore",
+      "/glm.nimble",
+      "/glm/mat_transform.nim",
+      "/glm/vec.nim",
+      "/glm/noise.nim",
+      "/glm/globals.nim",
+      "/glm/quat.nim"
+    ],
+    "binaries": [],
+    "specialVersions": [
+      "1.1.1"
+    ]
+  }
+}
