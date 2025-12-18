@@ -20,13 +20,15 @@ proc main() =
     axis0 = normal * (GLfloat_t(1) / normal.length)
     # fails 
     # v * (T(1) / v.length)
-    # axis = normalize[3,GLfloat_t](normal)
-    axis = normalize(normal)
+    axis = normalize[3,GLfloat_t](normal)
+    # axis = normalize(normal)
     # ok 
     temp0  = GLfloat_t(1 - c) * axis
     # fails
     temp  = GLfloat_t(1 - c) * axis0
     temp1  = (GLfloat_t(1) - GLfloat_t(c)) * axis0
+    # fails in Nim
+    # temp2  = (GLfloat_t(1) - GLfloat_t(c)) * axis
     # ok
     # tempNo  = (1 - c) * axis0
 

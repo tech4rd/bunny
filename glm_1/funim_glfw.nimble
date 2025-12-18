@@ -18,7 +18,7 @@ bin           = @["minimal",
 # Dependencies
 
 requires "nim >= 2.2.4"
-# requires "glm >= 1.1.1"
+requires "glm >= 1.1.1"
 
 task anotherTask, "Example Nimble script task":
   echo "New Nimble script task"
